@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../SCOUTS"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "SCOUTS"
+	}
+}

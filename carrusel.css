@@ -23,14 +23,14 @@
 /* Animación del carrusel */
 @keyframes mover {
     0%   { transform: translateX(0%); }
-    10%  { transform: translateX(-9%); }
-    20%  { transform: translateX(-18.2%); }
-    30%  { transform: translateX(-27.3%); }
-    40%  { transform: translateX(-36.6%); }
-    50%  { transform: translateX(-45.4%); }
-    60%  { transform: translateX(-54.3%); }
-    70%  { transform: translateX(-63.3%); }
-    80%  { transform: translateX(-72.6%); }
-    90%  { transform: translateX(-81.6%); }
+    10%  { transform: translateX(-9.09%); }
+    20%  { transform: translateX(-18.18%); }
+    30%  { transform: translateX(-27.27%); }
+    40%  { transform: translateX(-36.36%); }
+    50%  { transform: translateX(-45.45%); }
+    60%  { transform: translateX(-54.54%); }
+    70%  { transform: translateX(-63.63%); }
+    80%  { transform: translateX(-72.72%); }
+    90%  { transform: translateX(-81.81%); }
     100% { transform: translateX(-90.9%); }
 }
