@@ -31,12 +31,17 @@
 .submenu {
     position: relative;
     cursor: pointer;
+    height: 100%; /* Ocupa todo el alto de la barra para no dejar huecos */
+    display: flex;
+    align-items: center;
 }
 
 .submenu-contenido {
-    display: none;
+    display: flex;
+    visibility: hidden;
+    transition: visibility 0s 0.3s; /* Espera un poco antes de cerrarse */
     position: absolute;
-    top: 150%;
+    top: 100%; /* Pegado a la barra */
     left: 50%;
     transform: translateX(-50%);
     background-color: #800020;
@@ -55,7 +60,8 @@
 
 /* Mostrar submenú vertical */
 .submenu:hover .submenu-contenido {
-    display: flex;
+    visibility: visible;
+    transition-delay: 0s;
 }
 
 /* Submenú lateral */
@@ -64,9 +70,10 @@
 }
 
 .submenu-lateral {
-    display: none;
+    visibility: hidden;
+    transition: visibility 0s 0.3s;
     position: absolute;
-    top: 0;
+    bottom: 0; /* Crece hacia arriba para no salirse de la pantalla */
     left: 100%; /* aparece a la derecha */
     background-color: #800020;
     min-width: 150px;
@@ -81,7 +88,8 @@
 
 /* Mostrar submenú lateral */
 .clanes:hover .submenu-lateral {
-    display: block;
+    visibility: visible;
+    transition-delay: 0s;
 }
 
 /* Hover en submenús */
