@@ -7,6 +7,13 @@
     margin-bottom: 1vh;
 }
 
+/* En pantallas verticales, tan alto como ancho, para que no sobre tanto fondo */
+@media (orientation: portrait) {
+    .portada {
+        height: min(100vw, 78vh);
+    }
+}
+
 .portada .imagenes {
     display: flex;
     width: 1100%; /* Depende de cuántas imágenes tengas */

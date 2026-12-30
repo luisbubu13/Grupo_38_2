@@ -1,64 +1,39 @@
-html{
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden; /* Evita el scroll horizontal */
-    font-family: 'Poppins', sans-serif;
-}
-
-.limitador{
-    height: 0.9vh;
-    background-color: #800020;
-    border: 0.9vh solid rgb(255,174,0);
-}
-
-.nombre{
-    height: 14.5vh;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    text-align: center;
-    font-size: 2.4vh;
-}
-
-.nombre img{
-    height: 13vh;
-}
-
-.historia{
-    justify-content: center;
-    align-items: center;
+.historia {
     text-align: center;
     width: 90%;
     margin: 0 auto;
 }
 
 .historia,
-.preguntas{
-    font-size: 2.5vh;
+.preguntas {
+    font-size: max(1rem, 2.5vmin);
 }
 
-.preguntas{
+.preguntas {
     width: 80%;
     margin-bottom: 5vh;
 }
 
-.preguntas details{
+.preguntas details {
     border-bottom: solid 0.1vh white;
 }
 
-.preguntas summary{
-    height: 6vh;
+.preguntas summary {
+    min-height: max(6vh, 3rem); /* Crece si la pregunta ocupa varias líneas */
+    padding: 0.5rem 1rem;
     background-color: #800020;
     color: white;
-    justify-content: center;
     align-content: center;
+    cursor: pointer;
 }
 
-.preguntas span{
+.preguntas span {
     font-weight: bold;
 }
 
-
-.lol{
-    height: 35vh;
+@media (max-width: 900px) {
+    .preguntas {
+        width: 90%;
+        margin: 0 auto 5vh;
+    }
 }

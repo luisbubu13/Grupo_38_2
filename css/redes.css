@@ -1,29 +1,52 @@
-.visiones{
+.visiones {
     text-align: justify;
     display: flex;
-    flex-direction: row;
     justify-content: space-around;
     align-items: center;
-    align-content: center;
 }
 
-.vision{
-    margin: 3vw;
+.vision {
+    margin: 3vmax;
 }
 
-.redes{
+.redes {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    align-content: center;
 }
 
-.redes a{
+.redes a {
     text-decoration: none;
     color: black;
     margin: 0.2vw;
 }
 
-.redes img{
-    width: 3.3vw;
+.redes img {
+    width: max(3.3vw, 2.75rem); /* Nunca tan chico que cueste tocarlo */
+}
+
+/* Tablet: 2 columnas */
+@media (max-width: 900px) {
+    .visiones {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+
+    .redes {
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+}
+
+/* Celular: 1 columna */
+@media (max-width: 600px) {
+    .visiones {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .vision {
+        margin: 1.5vmax 6vw;
+    }
 }

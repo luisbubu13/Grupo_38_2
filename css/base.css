@@ -1,0 +1,56 @@
+/* Estilos que comparten todas las páginas.
+   Tamaños de pantalla:
+     celular:           hasta 600px
+     tablet / acostado: hasta 900px
+     compu:             más de 900px */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+.limitador {
+    height: 2.7vh;
+    background-color: #800020;
+    border: 0.9vh solid rgb(255,174,0);
+}
+
+.nombre {
+    min-height: 14.5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.nombre h1 {
+    margin: 0;
+    font-size: clamp(1.25rem, 4.8vh, 6.5vw); /* mínimo, ideal, máximo */
+}
+
+.nombre img {
+    height: min(13vh, 18vw); /* El más chico de los dos, para que quepa en celular */
+}
+
+.lol {
+    height: 35vh;
+}
+
+@media (max-width: 900px) {
+    body {
+        margin: 0;
+    }
+
+    .lol {
+        height: 5vh;
+    }
+}
